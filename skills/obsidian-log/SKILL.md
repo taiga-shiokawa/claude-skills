@@ -1,6 +1,6 @@
 ---
 name: obsidian-log
-description: Claude Code との会話を構造化サマリのノート1枚にまとめ、Obsidian 保管庫「AI Log」（%USERPROFILE%\Documents\AI Log）に保存し、続けて保管庫の Private リポジトリ（taiga-shiokawa/obsidian-ai-log）へコミット・push するスキル。「今の会話をメモして」「Obsidian に記録して」「ログを残して」「保管庫に残して」「今日の作業を保管庫にまとめて」「このセッションをノートにして」「保管庫を同期して」と言われたとき、またはセッションの区切りで /obsidian-log と入力されたときに必ず使う。Obsidian・保管庫・ノート・ログという語が出たら、明示的に「スキルを使って」と言われなくてもこのスキルを使うこと。要約を画面に表示するだけで保存が不要な依頼には使わない。Word の開発日誌や Excel 管理台帳への記録は別スキル（daily-report）なのでこちらは使わない。保管庫以外のリポジトリに対する git 操作にも使わない。
+description: Claude Code との会話を構造化サマリのノート1枚にまとめ、Obsidian 保管庫「AI Log」（%USERPROFILE%\Documents\AI Log）に保存し、続けて保管庫の Private リポジトリ（taiga-shiokawa/obsidian-ai-log）へコミット・push するスキル。「今の会話をメモして」「Obsidian に記録して」「ログを残して」「保管庫に残して」「今日の作業を保管庫にまとめて」「このセッションをノートにして」「保管庫を同期して」と言われたとき、またはセッションの区切りで /obsidian-log と入力されたときに必ず使う。Obsidian・保管庫・ノート・ログという語が出たら、明示的に「スキルを使って」と言われなくてもこのスキルを使うこと。要約を画面に表示するだけで保存が不要な依頼には使わない。Word の開発日誌や Excel 管理台帳への記録は別スキル（daily-report）なのでこちらは使わない。保管庫以外のリポジトリに対する git 操作にも使わない。Salesforce の考え（決定の理由・理解・問い）を保管庫「salesforce管理」のテーマ別ノートに書き足す依頼は salesforce-notes の役目なので、こちらは使わない。
 ---
 
 # obsidian-log — 会話を Obsidian 保管庫に残す
