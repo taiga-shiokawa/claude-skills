@@ -49,6 +49,7 @@ New-Item -ItemType Junction -Path "$env:USERPROFILE\.claude\skills" -Target "$PW
 | `hearing-sheet` | Drive のヒアリングシート雛形に沿ってヒアリングし、記入済みシートを Drive へ、`docs/idea.md` をローカルへ書き出す |
 | `natural-japanese` | 日本語文書の執筆・校正とAI臭さの除去。**サードパーティ製**（下記参照） |
 | `obsidian-log` | 会話を構造化サマリのノート1枚にまとめ、Obsidian 保管庫「AI Log」に保存し、保管庫の Private リポジトリ（`obsidian-ai-log`）へ commit / push する |
+| `salesforce-notes` | Salesforce の開発〜管理について、Issue に残らない考え（決定の理由・システムの理解・問い）を Obsidian 保管庫「salesforce管理」のテーマ別ノートに書き足して育てる |
 | `weekly-report` | エンジニアチームの週次報告書を Google ドキュメントとして作成し、Drive の指定フォルダへ `週次報告書_YYYYMMDD` で保存する |
 
 ## コマンド一覧
@@ -87,6 +88,7 @@ New-Item -ItemType Junction -Path "$env:USERPROFILE\.claude\skills" -Target "$PW
 | `fieldspec-os` MCP サーバ | `fsos-spec-fetcher` `/fsos-dev` | |
 | SharePoint 同期フォルダ | `daily-report` | `MySharePoint - DailyReport` |
 | Obsidian 保管庫 | `obsidian-log` | `~/Documents/AI Log`（[obsidian-ai-log](https://github.com/taiga-shiokawa/obsidian-ai-log) のクローン） |
+| Obsidian 保管庫「salesforce管理」 | `salesforce-notes` | `~/Desktop/salesforce/salesforce管理`（Git 管理なし） |
 
 ## サードパーティのスキル
 
